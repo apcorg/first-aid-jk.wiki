@@ -14,7 +14,7 @@ Filename of Kit #1 in French would be:
 
 > 2015-10-03-f08k01-accounts-hijacked-fr.markdown
 
-Update the value of "lang:" to the new language.
+In all the 13 new files, update the value of "lang:" to the new language.
 
 2) Create a new index.html file for the new language
 
